@@ -2,7 +2,7 @@
 
 A statistical look at the rule that accepts benchmark ports in Harbor, the evaluation framework behind Terminal-Bench.
 
-Poorva Barve, 2026. Short paper under preparation for the AGENT workshop at ICSE 2027.
+Poorva Barve, 2026. Accepted at the 2nd International Workshop on Agentic Engineering (AGENT 2027), co-located with ICSE 2027.
 
 [Read the paper](paper/main.pdf) · [Results summary](memos/results-memo.md)
 
